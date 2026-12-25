@@ -1,0 +1,311 @@
+/* Bill of Supply document. Fixed 1100px wide canvas, coordinates taken from the reference image. */
+
+.bd-page {
+  width: 1100px;
+  min-height: 1520px;
+  padding-bottom: 149px;
+  box-sizing: border-box;
+  background: #ffffff;
+  color: #000000;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  text-align: left;
+  overflow: hidden;
+}
+
+.bd-page div {
+  box-sizing: border-box;
+}
+
+.bd-top {
+  height: 86px;
+  line-height: 86px;
+  padding-left: 2px;
+  background: #125a95;
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.bd-addr {
+  padding: 12px 20px 8px;
+  text-align: center;
+}
+
+.bd-addr1 {
+  font-size: 19px;
+  letter-spacing: 0.5px;
+  line-height: 23px;
+}
+
+.bd-addr2 {
+  margin-top: 7px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  line-height: 24px;
+}
+
+.bd-title {
+  height: 50px;
+  line-height: 50px;
+  padding-left: 1px;
+  background: #125a95;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* Bill details + Bill to party boxes */
+.bd-boxes {
+  display: flex;
+  margin: 20px 15px 0;
+}
+
+.bd-box {
+  height: 190px;
+  background: #dbecf6;
+  border: 1px solid #334d5c;
+  padding: 8px 16px 0;
+  overflow: hidden;
+}
+
+.bd-box-left {
+  width: 525px;
+  flex: none;
+}
+
+.bd-box-right {
+  flex: 1;
+  margin-left: 9px;
+  min-width: 0;
+}
+
+.bd-box-head {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #125a95;
+}
+
+.bd-line {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 35px;
+  white-space: nowrap;
+}
+
+.bd-box-head + .bd-line {
+  margin-top: 6px;
+}
+
+.bd-party-name {
+  margin-top: 6px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 35px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.bd-party-addr {
+  margin-top: 5px;
+}
+
+.bd-party-addr-line {
+  font-size: 18px;
+  line-height: 22px;
+  margin-top: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.bd-party-addr-line:first-child {
+  margin-top: 0;
+}
+
+.bd-party-gstin {
+  margin-top: 10px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 22px;
+  white-space: nowrap;
+}
+
+.bd-party-state {
+  margin-top: 2px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 22px;
+  white-space: nowrap;
+}
+
+/* Note box */
+.bd-note {
+  margin: 21px 15px 0;
+  min-height: 120px;
+  background: #dbecf6;
+  border: 1px solid #334d5c;
+  padding: 9px 16px 12px;
+}
+
+.bd-note1 {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.bd-note2 {
+  margin-top: 9px;
+  font-size: 18px;
+  line-height: 23px;
+}
+
+.bd-note3 {
+  margin-top: 13px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+/* Items table */
+.bd-table {
+  width: 1070px;
+  margin: 19px 15px 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  background: #ffffff;
+}
+
+.bd-table th {
+  height: 56px;
+  padding: 6px 0 0;
+  background: #125a95;
+  color: #ffffff;
+  border: 1px solid #000000;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: center;
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.bd-table td {
+  height: 88px;
+  padding: 22px 6px 0;
+  background: #ffffff;
+  color: #000000;
+  border: 1px solid #000000;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  vertical-align: top;
+  overflow: hidden;
+}
+
+/* Total and amount in words */
+.bd-total {
+  position: relative;
+  height: 61px;
+  margin: 19px 15px 0;
+  border: 1px solid #000000;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.bd-total-label {
+  position: absolute;
+  left: 619px;
+  top: 18px;
+  white-space: nowrap;
+}
+
+.bd-total-value {
+  position: absolute;
+  right: 27px;
+  top: 18px;
+  white-space: nowrap;
+}
+
+.bd-words {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  margin: 15px 15px 0;
+  border: 1px solid #000000;
+  padding: 8px 20px 4px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+}
+
+/* Footer block */
+.bd-transport {
+  margin: 49px 15px 0 13px;
+}
+
+.bd-transport1 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 24px;
+  color: #125a95;
+  white-space: nowrap;
+}
+
+.bd-transport2 {
+  margin-top: 11px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 22px;
+  white-space: nowrap;
+}
+
+.bd-hr {
+  margin: 164px 16px 0;
+  height: 0;
+  border-top: 1px solid #000000;
+}
+
+.bd-sign1 {
+  margin-top: 9px;
+  padding-right: 156px;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  line-height: 22px;
+  text-align: right;
+}
+
+.bd-sign2 {
+  margin-top: 98px;
+  padding-right: 97px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 22px;
+  text-align: right;
+}
+
+.bd-footer {
+  margin-top: 48px;
+  padding: 0 20px;
+  font-size: 18px;
+  line-height: 22px;
+  color: #1a1a1a;
+  text-align: center;
+}
